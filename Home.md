@@ -1,6 +1,3 @@
-react-es6
-=========
+Welcome to the Wiki, you might want to checkout those resources:
 
-#Upgrade to react v0.14
-
-[Read the blog post about the upgrade](http://dev.topheman.com/upgraded-to-react-v0-14/)
+* [Advanced tasks](https://github.com/topheman/react-es6-redux/wiki/Advanced-tasks)
