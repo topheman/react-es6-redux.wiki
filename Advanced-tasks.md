@@ -1,5 +1,3 @@
-##Advanced tasks
-
 I only expose in the README the **main npm tasks that you'll need**, but as you'll see in the package.json, there are more of theme (that you can mix with environment variables).
 
 **Don't get overwhelmed by the number of tasks**, most of them are only handy shortcuts or tasks used in test / CI environments, you don't have to use them nor understand them.
