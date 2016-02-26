@@ -43,4 +43,4 @@ I only expose in the README the **main npm tasks that you'll need**, but as you'
 	* `production`: Minification, optimization, cache invalidation ...
 * `DEVTOOLS`: Includes the redux-devtools if set to `true`
 * `API_ROOT_URL`: Allows you to change the url of the github API (if you go through a proxy like [topheman-apis-proxy](https://github.com/topheman/topheman-apis-proxy))
-* `DISABLE_LINTER`: Disables linter if set to `true`
+* `LINTER`: Disables linter when set to `false` (by default at `true`)
