@@ -1,15 +1,6 @@
-I only expose in the README the **main npm tasks that you'll need**, but as you'll see in the package.json, there are more of theme (that you can mix with environment variables).
+The main tasks are already exposed in the README. Since the [v3.0.0](https://github.com/topheman/react-es6-redux/releases/tag/v3.0.0), the project follows the same development & build workflow as [topheman/webpack-babel-starter](https://github.com/topheman/webpack-babel-starter) (you should check it out if you want to know more).
 
-**Don't get overwhelmed by the number of tasks**, most of them are only handy shortcuts or tasks used in test / CI environments, you don't have to use them nor understand them.
-
-###Build tasks
-
-* `npm run build`: Basic build task which will generate all the assets (js/css/html) via webpack & gulp, highly customizable via env vars in the `build` folder.
-* `npm run clean`: Cleans up `build` folder (doesn't remove `.git` folder & `.gitignore` file)
-* `npm run build-prod`: Same as `npm run build`, but optimized for production
-* `npm run build-prod-all`: Same as `npm run build-prod`, including both production & devtool version
-* `npm run build-prod-owner`: Same as `npm run build-prod` preconfigured for topheman
-* `npm run build-prod-all-owner`: Same as `npm run build-prod-all` preconfigured for topheman
+Here are some specifics to this projects:
 
 ###Test tasks
 
@@ -19,16 +10,6 @@ I only expose in the README the **main npm tasks that you'll need**, but as you'
 * `npm run lint`: Lints the source code
 * `npm run lint-watch`: Lints the source code in continue (useful when you're fixing lots of linting errors)
 * `npm run test-e2e`: launches end to end tests via protractor (by default on your current webpack dev server launched in mock mode)
-* `npm run test-build`: Will `npm run build`, taking care of leaving the `build` folder like it was (by stashing/unstashing/resetting)
-
-###Development tasks
-
-* `npm run webpack`: Launches a basic webpack dev server, this task can be overloaded with all the env vars bellow
-* `npm run webpack-lazy`: Same as `npm run webpack` but without watching/reload and will only create bundle on request
-* `npm run webpack-dev`: Same as `npm run webpack`, with redux-devtools & connection to a local proxy
-* `npm run webpack-mock`: Same as `npm run webpack`, with all http requests mocked (no network needed, used for e2e tests)
-* `npm run webpack-mock-devtools`: Same as `npm run webpack-mock`, with redux-devtools
-* `npm run webpack-dev-simple`: Same as `npm run webpack`, with redux-devtools
 
 ###Configuration tasks
 
@@ -38,7 +19,7 @@ I only expose in the README the **main npm tasks that you'll need**, but as you'
 ###Environment variables
 
 * `NODE_ENV`: by default to `dev`:
-	* `dev`: You'll have sourcemaps, more infos via the console for debugging
+	* `development`: You'll have sourcemaps, more infos via the console for debugging
 	* `mock`: All http requests will be mocked (used for unit/e2e tests)
 	* `production`: Minification, optimization, cache invalidation ...
 * `DEVTOOLS`: Includes the redux-devtools if set to `true`
