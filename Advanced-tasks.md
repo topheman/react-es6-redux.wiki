@@ -5,8 +5,9 @@ Here are some specifics to this projects:
 ###Test tasks
 
 * `npm test`: Basic test command, linting & unit-testing the source code
-* `npm run unit-test`: Only launches unit tests
-* `npm run unit-test-watch`: Runs linting & unit tests in continue (useful when writing unit tests)
+* `npm run karma`: Only launches unit tests
+* `npm run karma-watch`: Runs unit tests in continue (useful when writing unit tests)
+* `npm run karma-coverage`: Runs unit tests & outputs code coverage in `build/reports/coverage`
 * `npm run lint`: Lints the source code
 * `npm run lint-watch`: Lints the source code in continue (useful when you're fixing lots of linting errors)
 * `npm run test-e2e`: launches end to end tests via protractor (by default on your current webpack dev server launched in mock mode)
@@ -18,7 +19,7 @@ Here are some specifics to this projects:
 
 ###Environment variables
 
-* `NODE_ENV`: by default to `dev`:
+* `NODE_ENV`: by default to `development`:
 	* `development`: You'll have sourcemaps, more infos via the console for debugging
 	* `mock`: All http requests will be mocked (used for unit/e2e tests)
 	* `production`: Minification, optimization, cache invalidation ...
