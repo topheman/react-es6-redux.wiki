@@ -8,6 +8,8 @@ Here are some specifics to this projects:
 * `npm run karma`: Only launches unit tests
 * `npm run karma-watch`: Runs unit tests in continue (useful when writing unit tests)
 * `npm run karma-coverage`: Runs unit tests & outputs code coverage in `build/reports/coverage`
+* `npm run mocha`: Runs unit tests directly through mocha
+* `npm run mocha-watch`: Runs unit tests directly through mocha in continue
 * `npm run lint`: Lints the source code
 * `npm run lint-watch`: Lints the source code in continue (useful when you're fixing lots of linting errors)
 * `npm run test-e2e`: launches end to end tests via protractor (by default on your current webpack dev server launched in mock mode)
